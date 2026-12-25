@@ -350,6 +350,4 @@ The analysis results should not be treated as definitive evidence of malicious a
 ---
 
 
-⭐ If you find this project useful, consider starring the repository!
-
 </div>
