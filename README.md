@@ -342,17 +342,8 @@ This toolkit was developed collaboratively as part of a university cybersecurity
 | Contributor |
 |:---|
 | **R Rafi** |
-| Lavan S |
-| Arunramanan Muruganantham |
-| Shafi Mahmud |
 
-**🏫 Institution:** Nottingham Trent University
 
-**📚 Module:** Cyber Security (ISYS20301)
-
-**💻 Project Type:** Group Cybersecurity Coursework
-
----
 
 ## ⚖️ Disclaimer
 
