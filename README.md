@@ -32,9 +32,7 @@ The toolkit consists of **five interconnected Python tools** that extract, analy
 
 By combining packet inspection, suspicious domain detection, IP reputation analysis, and HTTP traffic examination, the project demonstrates practical techniques used in **network forensics, threat detection, and incident investigation**.
 
-> 🎓 **Academic Project**
->
-> Developed as part of a group coursework assessment for the **Cyber Security (ISYS20301)** module at **Nottingham Trent University**.
+
 
 ---
 
