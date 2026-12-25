@@ -337,11 +337,7 @@ This project demonstrates practical experience in:
 
 ## 👥 Contributors
 
-This toolkit was developed collaboratively as part of a university cybersecurity coursework project.
-
-| Contributor |
-|:---|
-| **R Rafi** |
+This toolkit was developed by R Rafi
 
 
 
